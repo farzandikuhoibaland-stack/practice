@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>exam</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandDark: '#1B3764',
+            brandYellow: '#FFCA42',
+            brandLight: '#F4F8FF',
+          },
+          fontFamily: {
+            serif: ['Cardo', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-slate-700 font-sans antialiased">
+
+ 
+  <header class="bg-brandDark text-white">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-6">
+        <div class="flex items-center gap-2 font-serif text-2xl font-bold tracking-wide">
+          <img src="logo.png" alt="">
+        </div>
+      </div>
+
+     
+      <div class="flex items-center gap-8">
+        <nav class="hidden md:flex gap-6 text-sm text-slate-300">
+          <a href="#" class="text-brandYellow font-medium">Home</a>
+          <a href="#" class="hover:text-white transition">About</a>
+          <a href="#" class="hover:text-white transition">Pages</a>
+          <a href="#" class="hover:text-white transition">Contact Us</a>
+        </nav>
+        <a href="#" class="bg-brandYellow text-brandDark font-semibold px-6 py-3 text-sm shadow hover:bg-yellow-400 transition">Order Today</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="bg-brandDark text-white py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      
+      <div class="space-y-6">
+        <div class="flex items-center gap-3">
+          <span class="w-8 h-[2px] bg-brandYellow"></span>
+          <p class="font-serif italic text-slate-300 text-lg">Welcome To Pages!!!</p>
+        </div>
+        <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+          Your Books From <br/>The Best Writer.
+        </h1>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-lg">
+          We believe that reading books are essential to a healthy culture. They're where authors can connect with readers.
+        </p>
+        
+        <div class="flex flex-wrap items-center gap-6 pt-2">
+          <a href="#" class="bg-brandYellow text-brandDark font-semibold px-8 py-4 text-sm shadow hover:bg-yellow-400 transition">Order Today</a>
+          <a href="#" class="text-white font-medium border-b border-white pb-1 hover:text-brandYellow hover:border-brandYellow transition text-sm">Read Free Demo</a>
+        </div>
+
+        
+        <div class="grid grid-cols-3 gap-6 pt-8  max-w-lg">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-brandYellow"></span>
+              <span class="font-serif text-lg font-bold">Pages:</span>
+            </div>
+            <p class="text-xs text-slate-400 mt-1 pl-4">250pages</p>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-brandYellow"></span>
+              <span class="font-serif text-lg font-bold">Length:</span>
+            </div>
+            <p class="text-xs text-slate-400 mt-1 pl-4">10 Hours</p>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="w-2.5 h-2.5 rounded-full bg-brandYellow"></span>
+              <span class="font-serif text-lg font-bold">Rating:</span>
+            </div>
+            <p class="text-xs text-slate-400 mt-1 pl-4">4.5/5 (305 ratings)</p>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="flex justify-center">
+        <div class="bg-white text-slate-800 p-8 shadow-2xl max-w-md w-full border-8 border-white">
+          <img src="img1.png" alt="The Dark Light Book Cover" class="w-full h-auto object-cover shadow-sm">
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandDark">The Author's Book</h2>
+      <div class="w-12 h-1 bg-brandYellow mx-auto mt-3 mb-16"></div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-4xl mx-auto text-left">
+        
+        <div class="flex flex-col sm:flex-row gap-6 items-center bg-white p-6 rounded-lg  ">
+          <img src="img2.png" alt="Atomic One's Book Cover" class="w-44 h-auto object-cover shadow-md">
+          <div class="space-y-3">
+            <h3 class="font-serif text-2xl font-bold text-brandDark">Atomic One's</h3>
+            <p class="text-brandYellow font-semibold text-lg">$ 13.84 USD</p>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              As the book contains theoretical content as well as solved questions.
+            </p>
+            <div class="flex items-center gap-2 text-xs font-semibold text-brandDark pt-1">
+              <span class="w-2 h-2 rounded-full bg-brandYellow"></span> Printed Book
+            </div>
+            <a href="#" class="inline-block border border-brandYellow text-brandDark text-xs font-semibold px-6 py-2.5 mt-2 hover:bg-brandYellow transition">Order Now</a>
+          </div>
+        </div>
+
+     
+        <div class="flex flex-col sm:flex-row gap-6 items-center bg-white p-6 rounded-lg  ">
+          <img src="img1.png" alt="The Dark Light Book Cover" class="w-44 h-auto object-cover shadow-md">
+          <div class="space-y-3">
+            <h3 class="font-serif text-2xl font-bold text-brandDark">The Dark Light</h3>
+            <p class="text-brandYellow font-semibold text-lg">$ 86.11 USD</p>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              As the book contains theoretical content as well as solved questions.
+            </p>
+            <div class="flex items-center gap-2 text-xs font-semibold text-brandDark pt-1">
+              <span class="w-2 h-2 rounded-full bg-brandYellow"></span> Printed Book
+            </div>
+            <a href="#" class="inline-block border border-brandYellow text-brandDark text-xs font-semibold px-6 py-2.5 mt-2 hover:bg-brandYellow transition">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="py-20 bg-brandLight">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+     
+      <div class="flex justify-center relative">
+        <div class="border-4 border-brandYellow p-2 bg-transparent max-w-md w-full">
+          <img src="img3.png" alt="Author working on laptop" class="w-full h-auto object-cover shadow-lg relative -top-4 -left-4">
+        </div>
+      </div>
+
+      
+      <div class="space-y-6">
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandDark">About The Author</h2>
+        <div class="w-12 h-1 bg-brandYellow"></div>
+        <p class="text-slate-600 text-sm leading-relaxed">
+          We believe that bookstores are essential to a healthy culture. They're where authors can connect with readers, where we discover new writers, where children get hooked on the thrill of reading that can last a lifetime.
+        </p>
+
+       
+        <div class="grid grid-cols-3 gap-4 pt-4 text-center sm:text-left">
+          <div class="border-r border-slate-200 pr-4">
+            <h4 class="font-serif text-3xl font-bold text-brandDark">02</h4>
+            <p class="text-xs text-slate-500 mt-1">Books Published</p>
+          </div>
+          <div class="border-r border-slate-200 pr-4">
+            <h4 class="font-serif text-3xl font-bold text-brandDark">4.5</h4>
+            <p class="text-xs text-slate-500 mt-1">User Reviews</p>
+          </div>
+          <div>
+            <h4 class="font-serif text-3xl font-bold text-brandDark">04</h4>
+            <p class="text-xs text-slate-500 mt-1">Best Seller Awards</p>
+          </div>
+        </div>
+
+        
+        <div class="bg-brandDark text-white p-5 flex items-center gap-5 max-w-md mt-6 shadow-md">
+          <div class="bg-white p-2 shrink-0">
+           
+          <img src="qr.png" alt="">
+          </div>
+          <div class="text-xs space-y-1">
+            <h5 class="font-serif font-bold text-brandYellow text-sm">John Abraham , Ph.D</h5>
+            <p class="text-slate-300">Mail: johnabraham@gmail.com</p>
+            <p class="text-slate-300">Phone: (+22) 123 545 9000</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandDark">Trusted By The Best</h2>
+      <div class="w-12 h-1 bg-brandYellow mx-auto mt-3 mb-14"></div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <div class="flex flex-col items-center space-y-3 p-4">
+          <img src="i1.png" alt="Amazen Corp." class="h-16 object-contain">
+          <h4 class="font-serif text-lg font-bold text-brandDark">Amazen Corp.</h4>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            They has been helping readers, music lovers, and videophiles find quality material.
+          </p>
+        </div>
+        
+        <div class="flex flex-col items-center space-y-3 p-4">
+          <img src="i2.png" alt="Megan Books" class="h-16 object-contain">
+          <h4 class="font-serif text-lg font-bold text-brandDark">Megan Books</h4>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            We help physical bookstores manage their overstock to the book inventory.
+          </p>
+        </div>
+       
+        <div class="flex flex-col items-center space-y-3 p-4">
+          <img src="i3.png" alt="Megank" class="h-16 object-contain">
+          <h4 class="font-serif text-lg font-bold text-brandDark">Megank</h4>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            Bookstore serving up the full spectrum of Black literature and wine black books.
+          </p>
+        </div>
+    
+        <div class="flex flex-col items-center space-y-3 p-4">
+          <img src="i4.png" alt="Urban Store" class="h-16 object-contain">
+          <h4 class="font-serif text-lg font-bold text-brandDark">Urban Store</h4>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            We also carry the latest records, issues of all of your favorite comic books.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="bg-brandDark text-white py-16">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      <div class="space-y-4">
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold">Get Book Copy Today!</h2>
+        <div class="w-12 h-1 bg-brandYellow"></div>
+        <p class="text-slate-300 text-sm leading-relaxed max-w-md">
+          We believe that bookstores are essential to a healthy culture. They're where authors can connect with readers.
+        </p>
+        <div class="pt-2">
+          <a href="#" class="inline-block border border-brandYellow text-white font-semibold text-xs px-6 py-3 hover:bg-brandYellow hover:text-brandDark transition">Order Today</a>
+        </div>
+      </div>
+      <div class="flex justify-center">
+        <img src="img4.png" alt="Open book with cup of tea" class="w-full max-w-md h-auto object-cover rounded shadow-lg">
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandDark text-center">What Will You Learn?</h2>
+      <div class="w-12 h-1 bg-brandYellow mx-auto mt-3 mb-16"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div class="bg-brandLight p-6 space-y-3">
+            <span class="w-8 h-8 rounded-full bg-brandYellow text-brandDark font-bold flex items-center justify-center text-sm">01</span>
+            <p class="text-xs text-slate-600 leading-relaxed font-medium">
+              Use HDFS & Map Reduce for storing & analyzing data at scale.
+            </p>
+          </div>
+          <div class="bg-brandLight p-6 space-y-3">
+            <span class="w-8 h-8 rounded-full bg-brandYellow text-brandDark font-bold flex items-center justify-center text-sm">02</span>
+            <p class="text-xs text-slate-600 leading-relaxed font-medium">
+              Consume streaming data using Spark Streaming, Flink, and Storm.
+            </p>
+          </div>
+          <div class="bg-brandLight p-6 space-y-3">
+            <span class="w-8 h-8 rounded-full bg-brandYellow text-brandDark font-bold flex items-center justify-center text-sm">03</span>
+            <p class="text-xs text-slate-600 leading-relaxed font-medium">
+              Choose an appropriate data storage technology for your application.
+            </p>
+          </div>
+          <div class="bg-brandLight p-6 space-y-3">
+            <span class="w-8 h-8 rounded-full bg-brandYellow text-brandDark font-bold flex items-center justify-center text-sm">04</span>
+            <p class="text-xs text-slate-600 leading-relaxed font-medium">
+              Analyze non-relational data using HBase, Cassandra, and MongoDB.
+            </p>
+          </div>
+        </div>
+
+
+        <div class="flex justify-center">
+          <div class="border-4 border-brandYellow p-2 bg-transparent max-w-md w-full">
+            <img src="img5.png" alt="Person reading a book" class="w-full h-auto object-cover shadow-md relative -top-3 -left-3">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="py-20 bg-brandLight">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandDark">Enhance Knowledge & Vision</h2>
+      <div class="w-12 h-1 bg-brandYellow mx-auto mt-3 mb-16"></div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto text-left">
+        
+        <div class="bg-white p-8 rounded shadow-sm space-y-3">
+          <h3 class="font-serif text-xl font-bold text-brandDark">Chapter-1 Get Started Intro</h3>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            You can double your knowledge by reading this ever needed book that can last a lifetime.
+          </p>
+          <div class="flex items-center gap-6 pt-2 text-xs font-semibold text-brandDark">
+            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-brandYellow"></span> Pages : <span class="text-slate-500 font-normal">106pages</span></span>
+            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-brandYellow"></span> Length : <span class="text-slate-500 font-normal">2 Hours</span></span>
+          </div>
+        </div>
+
+      
+        <div class="bg-white p-8 rounded shadow-sm space-y-3">
+          <h3 class="font-serif text-xl font-bold text-brandDark">Chapter-2 The Roman Culture</h3>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            It will help to improve your life career with the perfect and needed knowledge about your life.
+          </p>
+          <div class="flex items-center gap-6 pt-2 text-xs font-semibold text-brandDark">
+            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-brandYellow"></span> Pages : <span class="text-slate-500 font-normal">180pages</span></span>
+            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-brandYellow"></span> Length : <span class="text-slate-500 font-normal">3 Hours</span></span>
+          </div>
+        </div>
+
+        
+        <div class="bg-white p-8 rounded shadow-sm space-y-3">
+          <h3 class="font-serif text-xl font-bold text-brandDark">Chapter-3 How They Servived</h3>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            We wanted to create an easy, convenient way for you to get your books & support.
+          </p>
+          <div class="flex items-center gap-6 pt-2 text-xs font-semibold text-brandDark">
+            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-brandYellow"></span> Pages : <span class="text-slate-500 font-normal">250pages</span></span>
+            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-brandYellow"></span> Length : <span class="text-slate-500 font-normal">4 Hours</span></span>
+          </div>
+        </div>
+
+     
+        <div class="bg-white p-8 rounded shadow-sm space-y-3">
+          <h3 class="font-serif text-xl font-bold text-brandDark">Chapter-4 The End Of Romans</h3>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            Promote your book via Pages shop to support your writing & reading career.
+          </p>
+          <div class="flex items-center gap-6 pt-2 text-xs font-semibold text-brandDark">
+            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-brandYellow"></span> Pages : <span class="text-slate-500 font-normal">175pages</span></span>
+            <span class="flex items-center gap-2"><span class="w-2.5 h-2.5 rounded-full bg-brandYellow"></span> Length : <span class="text-slate-500 font-normal">3 Hours</span></span>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="mt-12 space-y-4">
+        <a href="#" class="inline-block bg-brandYellow text-brandDark font-semibold px-8 py-4 text-sm shadow hover:bg-yellow-400 transition">Start A 15-Days Free Trail</a>
+        <p class="text-xs text-slate-400">Short description about each chapter <br/> <a href="#" class="text-brandDark underline font-medium">Have any questions?</a> Contact us</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div class="space-y-6">
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandDark">Words From Our Readers</h2>
+        <div class="w-12 h-1 bg-brandYellow"></div>
+        <p class="text-slate-500 text-sm leading-relaxed max-w-md">
+          We believe that bookstores are essential to a healthy culture. They're where authors can connect with readers, where we discover new writers, where children get hooked on the thrill of reading that can last a lifetime.
+        </p>
+        <div class="space-y-1">
+          <div class="flex items-center gap-2">
+            <img src="c1.png" alt="">
+            <span class="font-bold text-brandDark text-sm">(4.8/5)</span>
+          </div>
+          <p class="text-xs font-semibold text-brandDark">Overall Customer Ratings</p>
+        </div>
+      </div>
+
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+    
+        <div class="bg-brandDark text-white p-6 rounded space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="a1.jpg" alt="James Williams" class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <h4 class="font-serif font-bold text-sm">James Williams</h4>
+              <img src="c2.png" alt="">
+            </div>
+          </div>
+          <h5 class="font-serif text-sm font-semibold">" Great Books Collections "</h5>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            I was searching this book for many years and I was happy that I could find it here.
+          </p>
+        </div>
+
+       
+        <div class="bg-brandDark text-white p-6 rounded space-y-4">
+          <div class="flex items-center gap-3">
+            <img src="a2.jpg" alt="Angeline Flora" class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <h4 class="font-serif font-bold text-sm">Angeline Flora</h4>
+              <img src="c2.png" alt="">
+            </div>
+          </div>
+          <h5 class="font-serif text-sm font-semibold">" Creative Writing Skill "</h5>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Sent an email after to books arrived to ask about the author & I received a reply.
+          </p>
+        </div>
+
+      
+        <div class="bg-brandDark text-white p-6 rounded space-y-4 sm:col-span-2 sm:max-w-xs sm:mx-auto w-full">
+          <div class="flex items-center gap-3">
+            <img src="a3.jpg" alt="Chris Adams" class="w-12 h-12 rounded-full object-cover">
+            <div>
+              <h4 class="font-serif font-bold text-sm">Chris Adams</h4>
+              <img src="c2.png" alt="">
+            </div>
+          </div>
+          <h5 class="font-serif text-sm font-semibold">" Perfect Response Author "</h5>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            I had a question about the book and the author response was great & comfort.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="py-20 bg-brandLight">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandDark">Articles & Resources</h2>
+      <div class="w-12 h-1 bg-brandYellow mx-auto mt-3 mb-16"></div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <div class="bg-white rounded overflow-hidden shadow-sm text-left flex flex-col justify-between">
+          <img src="img6.jpg" alt="Woman studying on laptop" class="w-full h-52 object-cover">
+          <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+            <div class="space-y-2">
+              <h3 class="font-serif text-lg font-bold text-brandDark leading-snug">Significant reading has more info number</h3>
+              <p class="text-xs text-slate-500 leading-relaxed">
+                Override the digital divide with additional clickthroughs from DevOps for real-time schemas.
+              </p>
+            </div>
+            <div class="flex justify-between items-center pt-4 border-t border-slate-100 text-xs">
+              <a href="#" class="font-bold text-brandDark underline">Readmore</a>
+              <span class="text-slate-400">October 6, 2021</span>
+            </div>
+          </div>
+        </div>
+
+      
+        <div class="bg-white rounded overflow-hidden shadow-sm text-left flex flex-col justify-between">
+          <img src="img7.jpg" alt="Woman reading with dog" class="w-full h-52 object-cover">
+          <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+            <div class="space-y-2">
+              <h3 class="font-serif text-lg font-bold text-brandDark leading-snug">Many variations of pass majority have suffered</h3>
+              <p class="text-xs text-slate-500 leading-relaxed">
+                Capitalize on low-hanging fruit to identify a ballpark value-added activity to beta test.
+              </p>
+            </div>
+            <div class="flex justify-between items-center pt-4 border-t border-slate-100 text-xs">
+              <a href="#" class="font-bold text-brandDark underline">Readmore</a>
+              <span class="text-slate-400">October 6, 2021</span>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="bg-white rounded overflow-hidden shadow-sm text-left flex flex-col justify-between">
+          <img src="img8.jpg" alt="Man crafting book" class="w-full h-52 object-cover">
+          <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+            <div class="space-y-2">
+              <h3 class="font-serif text-lg font-bold text-brandDark leading-snug">Words which don't look even slightly believable</h3>
+              <p class="text-xs text-slate-500 leading-relaxed">
+                Podcasting operational change management inside of workflows to establish a framework.
+              </p>
+            </div>
+            <div class="flex justify-between items-center pt-4 border-t border-slate-100 text-xs">
+              <a href="#" class="font-bold text-brandDark underline">Readmore</a>
+              <span class="text-slate-400">October 6, 2021</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="bg-brandYellow p-10 md:p-16 text-center rounded space-y-6">
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brandDark">Get The Best Updates</h2>
+        <div class="w-12 h-0.5 bg-brandDark mx-auto"></div>
+        <p class="text-xs sm:text-sm text-brandDark max-w-lg mx-auto font-medium leading-relaxed">
+          Subscribe with your mail id to know the current update in book edition at your fingertip with in a minute.
+        </p>
+
+        <form class="flex flex-col sm:flex-row justify-center gap-3 max-w-xl mx-auto pt-2">
+          <input type="email" placeholder="Your Email ID..." class="px-5 py-3.5 text-xs text-slate-700 bg-white focus:outline-none w-full sm:w-2/3 shadow-inner">
+          <button type="submit" class="bg-brandDark text-white font-semibold px-8 py-3.5 text-xs hover:bg-slate-800 transition shadow">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="bg-brandDark text-white pt-16 pb-8 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+     <img src="f.png" alt="">
+
+      
+      <div class="space-y-3">
+        <h4 class="font-serif font-bold text-base text-white">Explore</h4>
+        <ul class="space-y-2 text-xs text-slate-300">
+          <li><a href="#" class="hover:text-brandYellow">••• Home</a></li>
+          <li><a href="#" class="hover:text-brandYellow">••• About</a></li>
+          <li><a href="#" class="hover:text-brandYellow">••• Articles</a></li>
+          <li><a href="#" class="hover:text-brandYellow">••• Our Store</a></li>
+          <li><a href="#" class="hover:text-brandYellow">••• Contact Us</a></li>
+        </ul>
+      </div>
+
+    
+      <div class="space-y-3">
+        <h4 class="font-serif font-bold text-base text-white">Utility Pages</h4>
+        <ul class="space-y-2 text-xs text-slate-300">
+          <li><a href="#" class="hover:text-brandYellow">••• Style Guide</a></li>
+          <li><a href="#" class="hover:text-brandYellow">••• 404 Not Found</a></li>
+          <li><a href="#" class="hover:text-brandYellow">••• Password Protected</a></li>
+          <li><a href="#" class="hover:text-brandYellow">••• Licenses</a></li>
+          <li><a href="#" class="hover:text-brandYellow">••• Changelog</a></li>
+        </ul>
+      </div>
+
+     
+      <div class="space-y-3 text-xs text-slate-300">
+        <h4 class="font-serif font-bold text-base text-white">Keep in Touch</h4>
+        <p><span class="font-semibold text-white">Address :</span> 24A Kingston St, Los Vegas NC 28202, USA.</p>
+        <p><span class="font-semibold text-white">Mail :</span> support@pages.com</p>
+        <p><span class="font-semibold text-white">Phone :</span> (+22) 123 - 4567 - 900</p>
+      </div>
+    </div>
+
+    <div class="max-w-6xl mx-auto px-6 mt-12 pt-6  text-center text-xs text-slate-400">
+      Drafted by <span class="text-white font-medium">VictorFlow</span> - Powered by <span class="text-white font-medium">Webflow</span> .
+    </div>
+  </footer>
+
+</body>
+</html>
